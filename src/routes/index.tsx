@@ -141,12 +141,11 @@ const PROCESS = [
 ];
 
 const PORTFOLIO = [
-  { img: pMenu, name: "Carta Brasa & Vino", cat: "Diseño de Menús", desc: "Menú QR + impreso premium.", link: "#" },
-  { img: pWeb, name: "Lumen Studio", cat: "Landing Page", desc: "Sitio corporativo con SEO.", link: "#" },
-  { img: pShop, name: "Nordia Store", cat: "E-commerce", desc: "Tienda online con pagos.", link: "#" },
+  { img: pMenu, name: "Carta Shiso", cat: "Diseño de Menús", desc: "Menú QR + impreso premium.", link: "https://shisocomidafusion.com/menu" },
+  { img: pWeb, name: "Shiso Cocina Fusión", cat: "Landing Page", desc: "Sitio corporativo con SEO.", link: "https://shisocomidafusion.com/" },
+  // { img: pShop, name: "Nordia Store", cat: "E-commerce", desc: "Tienda online con pagos.", link: "#" },
   { img: pAuto, name: "Flujo CRM", cat: "Automatización", desc: "Seguimiento automático de leads.", link: "#" },
   { img: pBot, name: "BotResto", cat: "Bot WhatsApp", desc: "Reservas y menú 24/7.", link: "#" },
-  { img: pMenu, name: "Café Aurora", cat: "Menú Digital", desc: "QR + diseño minimalista.", link: "#" },
 ];
 
 const BENEFITS: { icon: IconComp; bgIcon: IconComp; t: string; d: string }[] = [
@@ -326,7 +325,7 @@ function Hero() {
               <span className="absolute inline-flex h-full w-full animate-pulse-ring rounded-full bg-[var(--color-accent)]" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[var(--color-accent)]" />
             </span>
-            Agencia digital · Colombia
+            Agencia digital
           </span>
           <h1 className="h1 text-white">
             Automatizamos procesos y diseñamos{" "}
@@ -347,24 +346,6 @@ function Hero() {
             </a>
           </div>
 
-          <div className="mt-16 grid grid-cols-1 gap-3 sm:grid-cols-3">
-            {[
-              { k: "+50", v: "proyectos realizados" },
-              { k: "Diseño", v: "+ Automatización" },
-              { k: "Colombia", v: "atención nacional" },
-            ].map((m, i) => (
-              <motion.div
-                key={m.v}
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.4 + i * 0.1, duration: 0.6 }}
-                className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-md"
-              >
-                <div className="text-2xl font-extrabold text-white md:text-3xl">{m.k}</div>
-                <div className="mt-1 text-xs uppercase tracking-wider text-white/55">{m.v}</div>
-              </motion.div>
-            ))}
-          </div>
         </motion.div>
       </div>
     </section>
@@ -399,27 +380,6 @@ function FloatingChip({
   );
 }
 
-function Trust() {
-  return (
-    <section className="border-y border-border bg-muted/40 py-12">
-      <div className="container-x">
-        <p className="mb-6 text-center text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
-          Negocios que confían en soluciones digitales modernas
-        </p>
-        <div className="grid grid-cols-3 items-center gap-6 opacity-60 md:grid-cols-6">
-          {TRUST_LOGOS.map((l) => (
-            <div
-              key={l}
-              className="text-center text-lg font-extrabold tracking-[0.25em] text-foreground/60"
-            >
-              {l}
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
 
 function Services() {
   return (
@@ -1174,7 +1134,6 @@ function HomePage() {
     <main className="overflow-x-clip">
       <Header />
       <Hero />
-      <Trust />
       <Services />
       <Process />
       <Portfolio />

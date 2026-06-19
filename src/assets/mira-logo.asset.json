@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "asset_id": "2411fd57-8458-49ae-9f41-3f91d8d5aec5",
+  "asset_id": "new-logo-asset",
   "project_id": "12231689-b012-4d6f-a1eb-745ecd3bc136",
-  "url": "/__l5e/assets-v1/2411fd57-8458-49ae-9f41-3f91d8d5aec5/mira-logo.jpg",
-  "r2_key": "a/v1/12231689-b012-4d6f-a1eb-745ecd3bc136/2411fd57-8458-49ae-9f41-3f91d8d5aec5/mira-logo.jpg",
-  "original_filename": "mira-logo.jpg",
-  "size": 34449,
-  "content_type": "image/jpeg",
-  "created_at": "2026-06-11T17:31:55Z"
+  "url": "/src/assets/mira-logo.png",
+  "r2_key": "",
+  "original_filename": "mira-logo.png",
+  "size": 172583,
+  "content_type": "image/png",
+  "created_at": "2026-06-18T00:00:00Z"
 }
