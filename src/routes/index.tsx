@@ -31,7 +31,7 @@ import {
 import { WhatsappIcon } from "@/components/icons/WhatsappIcon";
 import { InstagramIcon } from "@/components/icons/InstagramIcon";
 
-import logo from "@/assets/mira-logo.asset.json";
+import logo from "@/assets/mira-logo.png";
 import founderImg from "@/assets/founder.jpg";
 import pMenu from "@/assets/p-menu.jpg";
 import pWeb from "@/assets/p-web.jpg";
@@ -213,7 +213,7 @@ function Header() {
         >
           <a href="#inicio" className="flex items-center gap-2.5 pl-1">
             <img
-              src={logo.url}
+              src={logo}
               alt="Mira Desing & Automation"
               className="h-9 w-9 rounded-md object-cover ring-1 ring-white/10"
               width={36}
@@ -1031,7 +1031,7 @@ function Footer() {
           <div>
             <div className="flex items-center gap-2.5">
               <img
-                src={logo.url}
+                src={logo}
                 alt="Mira"
                 width={36}
                 height={36}

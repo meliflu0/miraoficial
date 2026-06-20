@@ -55,10 +55,7 @@ function InstagramIcon({ className = "h-6 w-6" }) {
     }
   );
 }
-const url = "/src/assets/mira-logo.png";
-const logo = {
-  url
-};
+const logo = "/assets/mira-logo-BpRc9gcm.png";
 const founderImg = "/assets/founder-BiSyw7Pc.jpg";
 const pMenu = "/assets/p-menu-Bvz1rPvh.jpg";
 const pWeb = "/assets/p-web-CZVE41hd.jpg";
@@ -237,7 +234,7 @@ function Header() {
   return /* @__PURE__ */ jsxRuntimeExports.jsx("header", { className: `fixed inset-x-0 top-0 z-50 transition-all duration-500 ${scrolled ? "py-2" : "py-4"}`, children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "container-x", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: `flex items-center justify-between rounded-full border px-4 py-2 transition-all duration-500 ${scrolled ? "border-white/10 bg-[oklch(0.13_0.04_265/0.7)] shadow-[0_10px_40px_-10px_oklch(0_0_0/0.5)] backdrop-blur-xl" : "border-white/5 bg-[oklch(0.13_0.04_265/0.35)] backdrop-blur-md"}`, children: [
       /* @__PURE__ */ jsxRuntimeExports.jsxs("a", { href: "#inicio", className: "flex items-center gap-2.5 pl-1", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: logo.url, alt: "Mira Desing & Automation", className: "h-9 w-9 rounded-md object-cover ring-1 ring-white/10", width: 36, height: 36 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: logo, alt: "Mira Desing & Automation", className: "h-9 w-9 rounded-md object-cover ring-1 ring-white/10", width: 36, height: 36 }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-sm font-extrabold tracking-tight text-white", children: [
           "MIRA",
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-[var(--color-accent)]", children: "." })
@@ -642,8 +639,8 @@ function Contact() {
     const service = String(data.get("service") ?? "").trim();
     const message = String(data.get("message") ?? "").trim().slice(0, 1e3);
     const text = [`Hola Mira, soy ${name}.`, business && `Negocio: ${business}`, phone && `Teléfono: ${phone}`, email && `Email: ${email}`, service && `Servicio de interés: ${service}`, message && `Mensaje: ${message}`].filter(Boolean).join("\n");
-    const url2 = `https://wa.me/573204515189?text=${encodeURIComponent(text)}`;
-    window.open(url2, "_blank", "noopener,noreferrer");
+    const url = `https://wa.me/573204515189?text=${encodeURIComponent(text)}`;
+    window.open(url, "_blank", "noopener,noreferrer");
     setSubmitted(true);
     form.reset();
     setTimeout(() => setSubmitted(false), 4e3);
@@ -764,7 +761,7 @@ function Footer() {
       /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "grid gap-10 md:grid-cols-2 lg:grid-cols-4", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
           /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "flex items-center gap-2.5", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: logo.url, alt: "Mira", width: 36, height: 36, className: "h-9 w-9 rounded-md object-cover ring-1 ring-white/10" }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: logo, alt: "Mira", width: 36, height: 36, className: "h-9 w-9 rounded-md object-cover ring-1 ring-white/10" }),
             /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-sm font-extrabold tracking-tight text-white", children: [
               "MIRA",
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-[var(--color-accent)]", children: "." })
