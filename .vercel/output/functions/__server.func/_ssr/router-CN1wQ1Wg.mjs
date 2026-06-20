@@ -15,11 +15,8 @@ import "crypto";
 import "async_hooks";
 import "stream";
 import "../_libs/isbot.mjs";
-const url = "/__l5e/assets-v1/2411fd57-8458-49ae-9f41-3f91d8d5aec5/mira-logo.jpg";
-const logo = {
-  url
-};
-const appCss = "/assets/styles-BFpfYrFS.css";
+const favicon = "/assets/favicon-yh21wxgO.ico";
+const appCss = "/assets/styles-C2n9RgSi.css";
 function reportLovableError(error, context = {}) {
   if (typeof window === "undefined") return;
   window.__lovableEvents?.captureException?.(
@@ -46,7 +43,7 @@ function NotFoundComponent() {
 }
 function ErrorComponent({ error, reset }) {
   console.error(error);
-  const router2 = useRouter();
+  const router = useRouter();
   reactExports.useEffect(() => {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
   }, [error]);
@@ -58,7 +55,7 @@ function ErrorComponent({ error, reset }) {
         "button",
         {
           onClick: () => {
-            router2.invalidate();
+            router.invalidate();
             reset();
           },
           className: "btn-primary",
@@ -95,8 +92,8 @@ const Route$4 = createRootRouteWithContext()({
       { name: "twitter:card", content: "summary_large_image" }
     ],
     links: [
+      { rel: "icon", type: "image/x-icon", href: favicon },
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", type: "image/png", href: logo.url },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
@@ -165,7 +162,7 @@ const Route$1 = createFileRoute("/portafolio")({
   }),
   component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-const $$splitComponentImporter = () => import("./index-CW8-TCVW.mjs");
+const $$splitComponentImporter = () => import("./index-CwnawxyT.mjs");
 const Route = createFileRoute("/")({
   head: () => ({
     meta: [{
@@ -236,19 +233,14 @@ const rootRouteChildren = {
 const routeTree = Route$4._addFileChildren(rootRouteChildren)._addFileTypes();
 const getRouter = () => {
   const queryClient = new QueryClient();
-  const router2 = createRouter({
+  const router = createRouter({
     routeTree,
     context: { queryClient },
     scrollRestoration: true,
     defaultPreloadStaleTime: 0
   });
-  return router2;
+  return router;
 };
-const router = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
-  __proto__: null,
-  getRouter
-}, Symbol.toStringTag, { value: "Module" }));
 export {
-  logo as l,
-  router as r
+  getRouter
 };

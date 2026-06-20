@@ -1,6 +1,5 @@
 import { j as jsxRuntimeExports, r as reactExports } from "../_libs/react.mjs";
 import { L as Link } from "../_libs/tanstack__react-router.mjs";
-import { l as logo } from "./router-DxM_EAAa.mjs";
 import { a as ArrowRight, X, M as Menu, B as Bot, S as ShoppingBag, W as Workflow, G as Globe, U as UtensilsCrossed, b as Sparkles, R as Rocket, c as Users, H as Heart, T as Timer, Z as Zap, d as Target, E as Eye, L as Layers, e as ShieldCheck, f as Headphones, g as Wrench, C as ChevronDown, P as Phone, h as MapPin, i as Clock, j as Check } from "../_libs/lucide-react.mjs";
 import { A as AnimatePresence, m as motion, u as useScroll, a as useTransform } from "../_libs/framer-motion.mjs";
 import "../_libs/tanstack__router-core.mjs";
@@ -16,8 +15,6 @@ import "crypto";
 import "async_hooks";
 import "stream";
 import "../_libs/isbot.mjs";
-import "../_libs/tanstack__query-core.mjs";
-import "../_libs/tanstack__react-query.mjs";
 import "../_libs/motion-dom.mjs";
 import "../_libs/motion-utils.mjs";
 function WhatsappIcon({
@@ -58,10 +55,13 @@ function InstagramIcon({ className = "h-6 w-6" }) {
     }
   );
 }
-const founderImg = "/assets/founder-7uBH24tH.jpg";
-const pMenu = "/assets/p-menu-B3uR0pw7.jpg";
-const pWeb = "/assets/p-web-DPpi0Sg_.jpg";
-const pShop = "/assets/p-shop-Do636QW4.jpg";
+const url = "/src/assets/mira-logo.png";
+const logo = {
+  url
+};
+const founderImg = "/assets/founder-BiSyw7Pc.jpg";
+const pMenu = "/assets/p-menu-Bvz1rPvh.jpg";
+const pWeb = "/assets/p-web-CZVE41hd.jpg";
 const pAuto = "/assets/p-auto-eonEzPmU.jpg";
 const pBot = "/assets/p-bot-na2KfQug.jpg";
 const heroBg = "/assets/hero-bg-CIPOULmC.jpg";
@@ -142,43 +142,37 @@ const PROCESS = [{
   t: "Soporte y optimización",
   d: "Acompañamos tu crecimiento con mejoras continuas."
 }];
-const PORTFOLIO = [{
-  img: pMenu,
-  name: "Carta Brasa & Vino",
-  cat: "Diseño de Menús",
-  desc: "Menú QR + impreso premium.",
-  link: "#"
-}, {
-  img: pWeb,
-  name: "Lumen Studio",
-  cat: "Landing Page",
-  desc: "Sitio corporativo con SEO.",
-  link: "#"
-}, {
-  img: pShop,
-  name: "Nordia Store",
-  cat: "E-commerce",
-  desc: "Tienda online con pagos.",
-  link: "#"
-}, {
-  img: pAuto,
-  name: "Flujo CRM",
-  cat: "Automatización",
-  desc: "Seguimiento automático de leads.",
-  link: "#"
-}, {
-  img: pBot,
-  name: "BotResto",
-  cat: "Bot WhatsApp",
-  desc: "Reservas y menú 24/7.",
-  link: "#"
-}, {
-  img: pMenu,
-  name: "Café Aurora",
-  cat: "Menú Digital",
-  desc: "QR + diseño minimalista.",
-  link: "#"
-}];
+const PORTFOLIO = [
+  {
+    img: pMenu,
+    name: "Carta Shiso",
+    cat: "Diseño de Menús",
+    desc: "Menú QR + impreso premium.",
+    link: "https://shisocomidafusion.com/menu"
+  },
+  {
+    img: pWeb,
+    name: "Shiso Cocina Fusión",
+    cat: "Landing Page",
+    desc: "Sitio corporativo con SEO.",
+    link: "https://shisocomidafusion.com/"
+  },
+  // { img: pShop, name: "Nordia Store", cat: "E-commerce", desc: "Tienda online con pagos.", link: "#" },
+  {
+    img: pAuto,
+    name: "Flujo CRM",
+    cat: "Automatización",
+    desc: "Seguimiento automático de leads.",
+    link: "#"
+  },
+  {
+    img: pBot,
+    name: "BotResto",
+    cat: "Bot WhatsApp",
+    desc: "Reservas y menú 24/7.",
+    link: "#"
+  }
+];
 const BENEFITS = [{
   icon: Heart,
   bgIcon: Users,
@@ -229,7 +223,6 @@ const FAQ = [{
   q: "¿Ofrecen soporte después de la entrega?",
   a: "Sí. Incluimos un periodo de garantía y ofrecemos planes mensuales de mantenimiento, optimización y nuevas funcionalidades."
 }];
-const TRUST_LOGOS = ["NOVA", "ATLAS", "ORBIT", "LUMEN", "VERTEX", "PRISMA"];
 function Header() {
   const [scrolled, setScrolled] = reactExports.useState(false);
   const [open, setOpen] = reactExports.useState(false);
@@ -311,7 +304,7 @@ function Hero() {
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "absolute inline-flex h-full w-full animate-pulse-ring rounded-full bg-[var(--color-accent)]" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "relative inline-flex h-1.5 w-1.5 rounded-full bg-[var(--color-accent)]" })
         ] }),
-        "Agencia digital · Colombia"
+        "Agencia digital"
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("h1", { className: "h1 text-white", children: [
         "Automatizamos procesos y diseñamos",
@@ -326,29 +319,7 @@ function Hero() {
           /* @__PURE__ */ jsxRuntimeExports.jsx(ArrowRight, { className: "h-4 w-4" })
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("a", { href: "#servicios", className: "btn-ghost-dark", children: "Ver servicios" })
-      ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "mt-16 grid grid-cols-1 gap-3 sm:grid-cols-3", children: [{
-        k: "+50",
-        v: "proyectos realizados"
-      }, {
-        k: "Diseño",
-        v: "+ Automatización"
-      }, {
-        k: "Colombia",
-        v: "atención nacional"
-      }].map((m, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs(motion.div, { initial: {
-        opacity: 0,
-        y: 16
-      }, animate: {
-        opacity: 1,
-        y: 0
-      }, transition: {
-        delay: 0.4 + i * 0.1,
-        duration: 0.6
-      }, className: "rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-md", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-2xl font-extrabold text-white md:text-3xl", children: m.k }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "mt-1 text-xs uppercase tracking-wider text-white/55", children: m.v })
-      ] }, m.v)) })
+      ] })
     ] }) })
   ] });
 }
@@ -370,12 +341,6 @@ function FloatingChip({
   }, className: `absolute z-0 ${className}`, children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "animate-float-slow flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.06] px-3.5 py-2 text-xs font-medium text-white/85 shadow-[0_10px_40px_-10px_oklch(0_0_0/0.6)] backdrop-blur-xl", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "flex h-6 w-6 items-center justify-center rounded-full bg-[var(--gradient-primary)] text-white", children: /* @__PURE__ */ jsxRuntimeExports.jsx(Icon, { className: "h-3 w-3" }) }),
     label
-  ] }) });
-}
-function Trust() {
-  return /* @__PURE__ */ jsxRuntimeExports.jsx("section", { className: "border-y border-border bg-muted/40 py-12", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "container-x", children: [
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "mb-6 text-center text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground", children: "Negocios que confían en soluciones digitales modernas" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "grid grid-cols-3 items-center gap-6 opacity-60 md:grid-cols-6", children: TRUST_LOGOS.map((l) => /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "text-center text-lg font-extrabold tracking-[0.25em] text-foreground/60", children: l }, l)) })
   ] }) });
 }
 function Services() {
@@ -677,8 +642,8 @@ function Contact() {
     const service = String(data.get("service") ?? "").trim();
     const message = String(data.get("message") ?? "").trim().slice(0, 1e3);
     const text = [`Hola Mira, soy ${name}.`, business && `Negocio: ${business}`, phone && `Teléfono: ${phone}`, email && `Email: ${email}`, service && `Servicio de interés: ${service}`, message && `Mensaje: ${message}`].filter(Boolean).join("\n");
-    const url = `https://wa.me/573204515189?text=${encodeURIComponent(text)}`;
-    window.open(url, "_blank", "noopener,noreferrer");
+    const url2 = `https://wa.me/573204515189?text=${encodeURIComponent(text)}`;
+    window.open(url2, "_blank", "noopener,noreferrer");
     setSubmitted(true);
     form.reset();
     setTimeout(() => setSubmitted(false), 4e3);
@@ -865,7 +830,6 @@ function HomePage() {
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("main", { className: "overflow-x-clip", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(Header, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx(Hero, {}),
-    /* @__PURE__ */ jsxRuntimeExports.jsx(Trust, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx(Services, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx(Process, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx(Portfolio, {}),
