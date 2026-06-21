@@ -234,7 +234,7 @@ function Header() {
   return /* @__PURE__ */ jsxRuntimeExports.jsx("header", { className: `fixed inset-x-0 top-0 z-50 transition-all duration-500 ${scrolled ? "py-2" : "py-4"}`, children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "container-x", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: `flex items-center justify-between rounded-full border px-4 py-2 transition-all duration-500 ${scrolled ? "border-white/10 bg-[oklch(0.13_0.04_265/0.7)] shadow-[0_10px_40px_-10px_oklch(0_0_0/0.5)] backdrop-blur-xl" : "border-white/5 bg-[oklch(0.13_0.04_265/0.35)] backdrop-blur-md"}`, children: [
       /* @__PURE__ */ jsxRuntimeExports.jsxs("a", { href: "#inicio", className: "flex items-center gap-2.5 pl-1", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: logo, alt: "Mira Desing & Automation", className: "h-9 w-9 rounded-md object-cover ring-1 ring-white/10", width: 36, height: 36 }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: logo, alt: "Mira Design & Automation", className: "h-9 w-9 rounded-md object-cover ring-1 ring-white/10", width: 36, height: 36 }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "text-sm font-extrabold tracking-tight text-white", children: [
           "MIRA",
           /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-[var(--color-accent)]", children: "." })
@@ -304,12 +304,12 @@ function Hero() {
         "Agencia digital"
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("h1", { className: "h1 text-white", children: [
-        "Automatizamos procesos y diseñamos",
+        "Consigue más clientes con una",
         " ",
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-gradient", children: "experiencias digitales" }),
-        " que hacen crecer tu negocio."
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-gradient", children: "página web" }),
+        " diseñada para vender."
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "mx-auto mt-6 max-w-2xl text-base text-white/70 md:text-lg", children: "Mira Desing & Automation ayuda a negocios locales y digitales a vender más mediante diseño estratégico, páginas web profesionales y automatizaciones inteligentes." }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "mx-auto mt-6 max-w-2xl text-base text-white/70 md:text-lg", children: "Mira Design & Automation ayuda a negocios locales y digitales a vender más mediante diseño estratégico, páginas web profesionales y automatizaciones inteligentes." }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("a", { href: WHATSAPP_URL, target: "_blank", rel: "noreferrer", className: "btn-primary", children: [
           "Agenda una asesoría gratuita",
@@ -496,10 +496,10 @@ function About() {
       /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "eyebrow", children: "Sobre Nosotros" }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("h2", { className: "h2 mt-4", children: [
         "Conoce a ",
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-gradient", children: "Mira Desing & Automation" })
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-gradient", children: "Mira Design & Automation" })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "mt-5 text-lg text-muted-foreground", children: [
-        "Mira Desing & Automation es una agencia independiente creada por",
+        "Mira Design & Automation es una agencia independiente creada por",
         " ",
         /* @__PURE__ */ jsxRuntimeExports.jsx("strong", { className: "text-foreground", children: "Erik Santiago Parra Perez" }),
         ", especializada en diseño digital, desarrollo web y automatización de procesos para negocios que buscan crecer de forma profesional."
@@ -794,7 +794,7 @@ function Footer() {
         ] })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/45 md:flex-row", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "© 2026 Mira Desing & Automation. Todos los derechos reservados." }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("p", { children: "© 2026 Mira Design & Automation. Todos los derechos reservados." }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("nav", { className: "flex flex-wrap items-center justify-center gap-x-5 gap-y-2", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx(Link, { to: "/terminos", className: "transition-colors hover:text-white", children: "Términos y Condiciones" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx(Link, { to: "/privacidad", className: "transition-colors hover:text-white", children: "Política de Privacidad" })

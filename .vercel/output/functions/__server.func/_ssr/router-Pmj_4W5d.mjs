@@ -72,7 +72,7 @@ const Route$4 = createRootRouteWithContext()({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#020617" },
-      { title: "Mira Desing & Automation | Diseño Web, Menús y Automatizaciones en Colombia" },
+      { title: "Mira Design & Automation | Diseño Web, Menús y Automatizaciones en Colombia" },
       {
         name: "description",
         content: "Agencia especializada en diseño de menús, páginas web, tiendas online y automatizaciones para negocios en Colombia. Moderniza tu negocio y vende más."
@@ -81,14 +81,14 @@ const Route$4 = createRootRouteWithContext()({
         name: "keywords",
         content: "diseño web colombia, automatizaciones para negocios, bots whatsapp colombia, agencia digital colombia, diseño de menús profesionales, tiendas online colombia"
       },
-      { name: "author", content: "Mira Desing & Automation" },
-      { property: "og:title", content: "Mira Desing & Automation | Diseño y Automatización" },
+      { name: "author", content: "Mira Design & Automation" },
+      { property: "og:title", content: "Mira Design & Automation | Diseño y Automatización" },
       {
         property: "og:description",
         content: "Diseño estratégico, páginas web profesionales y automatizaciones inteligentes para hacer crecer tu negocio."
       },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Mira Desing & Automation" },
+      { property: "og:site_name", content: "Mira Design & Automation" },
       { name: "twitter:card", content: "summary_large_image" }
     ],
     links: [
@@ -124,10 +124,10 @@ const $$splitComponentImporter$3 = () => import("./terminos-6aOkZgG4.mjs");
 const Route$3 = createFileRoute("/terminos")({
   head: () => ({
     meta: [{
-      title: "Términos y Condiciones | Mira Desing & Automation"
+      title: "Términos y Condiciones | Mira Design & Automation"
     }, {
       name: "description",
-      content: "Términos y condiciones de uso de los servicios de Mira Desing & Automation conforme a la legislación colombiana."
+      content: "Términos y condiciones de uso de los servicios de Mira Design & Automation conforme a la legislación colombiana."
     }]
   }),
   component: lazyRouteComponent($$splitComponentImporter$3, "component")
@@ -136,10 +136,10 @@ const $$splitComponentImporter$2 = () => import("./privacidad-C9haIma6.mjs");
 const Route$2 = createFileRoute("/privacidad")({
   head: () => ({
     meta: [{
-      title: "Política de Privacidad | Mira Desing & Automation"
+      title: "Política de Privacidad | Mira Design & Automation"
     }, {
       name: "description",
-      content: "Política de tratamiento de datos personales de Mira Desing & Automation conforme a la Ley 1581 de 2012 y el Decreto 1377 de 2013 de Colombia."
+      content: "Política de tratamiento de datos personales de Mira Design & Automation conforme a la Ley 1581 de 2012 y el Decreto 1377 de 2013 de Colombia."
     }]
   }),
   component: lazyRouteComponent($$splitComponentImporter$2, "component")
@@ -148,13 +148,13 @@ const $$splitComponentImporter$1 = () => import("./portafolio-DUS8W9Qs.mjs");
 const Route$1 = createFileRoute("/portafolio")({
   head: () => ({
     meta: [{
-      title: "Portafolio | Mira Desing & Automation"
+      title: "Portafolio | Mira Design & Automation"
     }, {
       name: "description",
-      content: "Explora más proyectos de Mira Desing & Automation: menús, sitios web, tiendas online, automatizaciones y bots de WhatsApp."
+      content: "Explora más proyectos de Mira Design & Automation: menús, sitios web, tiendas online, automatizaciones y bots de WhatsApp."
     }, {
       property: "og:title",
-      content: "Portafolio | Mira Desing & Automation"
+      content: "Portafolio | Mira Design & Automation"
     }, {
       property: "og:description",
       content: "Más proyectos realizados por la agencia."
@@ -166,13 +166,13 @@ const $$splitComponentImporter = () => import("./index-DoWK2iyN.mjs");
 const Route = createFileRoute("/")({
   head: () => ({
     meta: [{
-      title: "Mira Desing & Automation | Diseño Web, Menús y Automatizaciones en Colombia"
+      title: "Mira Design & Automation | Diseño Web, Menús y Automatizaciones en Colombia"
     }, {
       name: "description",
       content: "Agencia especializada en diseño de menús, páginas web, tiendas online y automatizaciones para negocios en Colombia. Moderniza tu negocio y vende más."
     }, {
       property: "og:title",
-      content: "Mira Desing & Automation"
+      content: "Mira Design & Automation"
     }, {
       property: "og:description",
       content: "Automatizamos procesos y diseñamos experiencias digitales que hacen crecer tu negocio."
@@ -189,7 +189,7 @@ const Route = createFileRoute("/")({
       children: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
-        name: "Mira Desing & Automation",
+        name: "Mira Design & Automation",
         description: "Agencia de diseño web, menús digitales, tiendas online, automatizaciones y bots de WhatsApp.",
         areaServed: "Colombia",
         telephone: "+57 320 451 5189",

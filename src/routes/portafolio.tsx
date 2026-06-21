@@ -4,13 +4,13 @@ import { ArrowLeft } from "lucide-react";
 export const Route = createFileRoute("/portafolio")({
   head: () => ({
     meta: [
-      { title: "Portafolio | Mira Desing & Automation" },
+      { title: "Portafolio | Mira Design & Automation" },
       {
         name: "description",
         content:
-          "Explora más proyectos de Mira Desing & Automation: menús, sitios web, tiendas online, automatizaciones y bots de WhatsApp.",
+          "Explora más proyectos de Mira Design & Automation: menús, sitios web, tiendas online, automatizaciones y bots de WhatsApp.",
       },
-      { property: "og:title", content: "Portafolio | Mira Desing & Automation" },
+      { property: "og:title", content: "Portafolio | Mira Design & Automation" },
       {
         property: "og:description",
         content: "Más proyectos realizados por la agencia.",

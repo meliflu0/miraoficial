@@ -45,13 +45,13 @@ type IconComp = ComponentType<SVGProps<SVGSVGElement> & { className?: string }>;
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Mira Desing & Automation | Diseño Web, Menús y Automatizaciones en Colombia" },
+      { title: "Mira Design & Automation | Diseño Web, Menús y Automatizaciones en Colombia" },
       {
         name: "description",
         content:
           "Agencia especializada en diseño de menús, páginas web, tiendas online y automatizaciones para negocios en Colombia. Moderniza tu negocio y vende más.",
       },
-      { property: "og:title", content: "Mira Desing & Automation" },
+      { property: "og:title", content: "Mira Design & Automation" },
       {
         property: "og:description",
         content:
@@ -66,7 +66,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
-          name: "Mira Desing & Automation",
+          name: "Mira Design & Automation",
           description:
             "Agencia de diseño web, menús digitales, tiendas online, automatizaciones y bots de WhatsApp.",
           areaServed: "Colombia",
@@ -214,7 +214,7 @@ function Header() {
           <a href="#inicio" className="flex items-center gap-2.5 pl-1">
             <img
               src={logo}
-              alt="Mira Desing & Automation"
+              alt="Mira Design & Automation"
               className="h-9 w-9 rounded-md object-cover ring-1 ring-white/10"
               width={36}
               height={36}
@@ -328,13 +328,12 @@ function Hero() {
             Agencia digital
           </span>
           <h1 className="h1 text-white">
-            Automatizamos procesos y diseñamos{" "}
-            <span className="text-gradient">experiencias digitales</span> que hacen crecer tu
-            negocio.
+            Consigue más clientes con una{" "}
+            <span className="text-gradient">página web</span> diseñada para vender.
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base text-white/70 md:text-lg">
-            Mira Desing & Automation ayuda a negocios locales y digitales a vender más mediante
-            diseño estratégico, páginas web profesionales y automatizaciones inteligentes.
+            Diseñamos páginas web modernas y automatizaciones que ayudan a negocios locales a
+            conseguir más clientes.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="btn-primary">
@@ -610,10 +609,10 @@ function About() {
           >
             <span className="eyebrow">Sobre Nosotros</span>
             <h2 className="h2 mt-4">
-              Conoce a <span className="text-gradient">Mira Desing & Automation</span>
+              Conoce a <span className="text-gradient">Mira Design & Automation</span>
             </h2>
             <p className="mt-5 text-lg text-muted-foreground">
-              Mira Desing & Automation es una agencia independiente creada por{" "}
+              Mira Design & Automation es una agencia independiente creada por{" "}
               <strong className="text-foreground">Erik Santiago Parra Perez</strong>, especializada
               en diseño digital, desarrollo web y automatización de procesos para negocios que
               buscan crecer de forma profesional.
@@ -1079,7 +1078,7 @@ function Footer() {
           </div>
         </div>
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/45 md:flex-row">
-          <p>© 2026 Mira Desing & Automation. Todos los derechos reservados.</p>
+          <p>© 2026 Mira Design & Automation. Todos los derechos reservados.</p>
           <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
             <Link to="/terminos" className="transition-colors hover:text-white">
               Términos y Condiciones

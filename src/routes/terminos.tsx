@@ -4,11 +4,11 @@ import { ArrowLeft } from "lucide-react";
 export const Route = createFileRoute("/terminos")({
   head: () => ({
     meta: [
-      { title: "Términos y Condiciones | Mira Desing & Automation" },
+      { title: "Términos y Condiciones | Mira Design & Automation" },
       {
         name: "description",
         content:
-          "Términos y condiciones de uso de los servicios de Mira Desing & Automation conforme a la legislación colombiana.",
+          "Términos y condiciones de uso de los servicios de Mira Design & Automation conforme a la legislación colombiana.",
       },
     ],
   }),
@@ -35,7 +35,7 @@ function TermsPage() {
           <section className="mt-10 space-y-6 text-foreground/80">
             <p>
               Los presentes Términos y Condiciones regulan el uso del sitio web y la contratación
-              de los servicios prestados por <strong>Mira Desing & Automation</strong>, agencia
+              de los servicios prestados por <strong>Mira Design & Automation</strong>, agencia
               independiente operada por Erik Santiago Parra Perez, con domicilio comercial en el
               departamento del Meta, Colombia (en adelante, "la Agencia"). Al acceder al sitio o
               contratar nuestros servicios, el usuario acepta plenamente estas condiciones.

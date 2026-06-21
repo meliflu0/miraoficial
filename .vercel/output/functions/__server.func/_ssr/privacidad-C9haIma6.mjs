@@ -32,12 +32,12 @@ function PrivacyPage() {
           " ",
           /* @__PURE__ */ jsxRuntimeExports.jsx("strong", { children: "Decreto 1377 de 2013" }),
           " y demás normas concordantes de la República de Colombia, ",
-          /* @__PURE__ */ jsxRuntimeExports.jsx("strong", { children: "Mira Desing & Automation" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("strong", { children: "Mira Design & Automation" }),
           ' (en adelante, "la Agencia"), operada por Erik Santiago Parra Perez, con domicilio en el departamento del Meta, Colombia, adopta la presente Política para el Tratamiento de Datos Personales.'
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "text-xl font-extrabold text-foreground", children: "1. Responsable del tratamiento" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
-          "Mira Desing & Automation — Erik Santiago Parra Perez. ",
+          "Mira Design & Automation — Erik Santiago Parra Perez. ",
           /* @__PURE__ */ jsxRuntimeExports.jsx("br", {}),
           "WhatsApp: +57 320 451 5189 · Instagram: @tech.parr · Meta, Colombia."
         ] }),

@@ -74,7 +74,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#020617" },
-      { title: "Mira Desing & Automation | Diseño Web, Menús y Automatizaciones en Colombia" },
+      { title: "Mira Design & Automation | Diseño Web, Menús y Automatizaciones en Colombia" },
       {
         name: "description",
         content:
@@ -85,15 +85,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "diseño web colombia, automatizaciones para negocios, bots whatsapp colombia, agencia digital colombia, diseño de menús profesionales, tiendas online colombia",
       },
-      { name: "author", content: "Mira Desing & Automation" },
-      { property: "og:title", content: "Mira Desing & Automation | Diseño y Automatización" },
+      { name: "author", content: "Mira Design & Automation" },
+      { property: "og:title", content: "Mira Design & Automation | Diseño y Automatización" },
       {
         property: "og:description",
         content:
           "Diseño estratégico, páginas web profesionales y automatizaciones inteligentes para hacer crecer tu negocio.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Mira Desing & Automation" },
+      { property: "og:site_name", content: "Mira Design & Automation" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

@@ -4,11 +4,11 @@ import { ArrowLeft } from "lucide-react";
 export const Route = createFileRoute("/privacidad")({
   head: () => ({
     meta: [
-      { title: "Política de Privacidad | Mira Desing & Automation" },
+      { title: "Política de Privacidad | Mira Design & Automation" },
       {
         name: "description",
         content:
-          "Política de tratamiento de datos personales de Mira Desing & Automation conforme a la Ley 1581 de 2012 y el Decreto 1377 de 2013 de Colombia.",
+          "Política de tratamiento de datos personales de Mira Design & Automation conforme a la Ley 1581 de 2012 y el Decreto 1377 de 2013 de Colombia.",
       },
     ],
   }),
@@ -36,14 +36,14 @@ function PrivacyPage() {
             <p>
               En cumplimiento de la <strong>Ley 1581 de 2012</strong>, el{" "}
               <strong>Decreto 1377 de 2013</strong> y demás normas concordantes de la República de
-              Colombia, <strong>Mira Desing & Automation</strong> (en adelante, "la Agencia"),
+              Colombia, <strong>Mira Design & Automation</strong> (en adelante, "la Agencia"),
               operada por Erik Santiago Parra Perez, con domicilio en el departamento del Meta,
               Colombia, adopta la presente Política para el Tratamiento de Datos Personales.
             </p>
 
             <h2 className="text-xl font-extrabold text-foreground">1. Responsable del tratamiento</h2>
             <p>
-              Mira Desing & Automation — Erik Santiago Parra Perez. <br />
+              Mira Design & Automation — Erik Santiago Parra Perez. <br />
               WhatsApp: +57 320 451 5189 · Instagram: @tech.parr · Meta, Colombia.
             </p>
 

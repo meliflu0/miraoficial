@@ -27,7 +27,7 @@ function TermsPage() {
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: "mt-10 space-y-6 text-foreground/80", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
           "Los presentes Términos y Condiciones regulan el uso del sitio web y la contratación de los servicios prestados por ",
-          /* @__PURE__ */ jsxRuntimeExports.jsx("strong", { children: "Mira Desing & Automation" }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("strong", { children: "Mira Design & Automation" }),
           ', agencia independiente operada por Erik Santiago Parra Perez, con domicilio comercial en el departamento del Meta, Colombia (en adelante, "la Agencia"). Al acceder al sitio o contratar nuestros servicios, el usuario acepta plenamente estas condiciones.'
         ] }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "text-xl font-extrabold text-foreground", children: "1. Objeto" }),
